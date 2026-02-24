@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Niresh 💙</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#87CEFA,#1E90FF);
+    color:white;
+    text-align:center;
+}
+
+.section{
+    display:none;
+    padding:20px;
+}
+
+.active{
+    display:block;
+}
+
+.card{
+    background: rgba(255,255,255,0.15);
+    padding:20px;
+    border-radius:20px;
+    margin:20px auto;
+    max-width:450px;
+}
+
+textarea{
+    width:100%;
+    padding:8px;
+    margin:8px 0 15px 0;
+    border-radius:10px;
+    border:none;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:white;
+    color:#1E90FF;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+img{
+    width:90%;
+    max-width:300px;
+    border-radius:15px;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ONLINE ROMANTIC INSTRUMENTAL -->
+<audio id="music" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8b9c1c9a3.mp3?filename=romantic-piano-110624.mp3" type="audio/mpeg">
+</audio>
+
+<!-- INTRO -->
+<div class="section active" id="intro">
+<div class="card">
+<h2>Niresh 💙</h2>
+<p>
+Niresh… Sometimes naan overthink pannalam, Konjam emotional aagalam, Aana oru vishayam mattum change aagathu — <b>Un mela irukura en love</b> Naan unna choose panninen Daily daily again and again. Un kooda dhaan naan future imagine panren. Un kooda dhaan naan grow aaganum nu aasai padren. Whatever happens,Nan unna vida maaten. Nee enaku important illa… Nee dhan en priority. 💙 Forever un pakkathula nikka Ready ah irukuran💍✨ Niresh… will you stay with me forever?
+</p>
+<button onclick="startLove()">Open My Heart 💙</button>
+</div>
+</div>
+
+<!-- QUESTIONS -->
+<div class="section" id="questions">
+<div class="card">
+<h2>💖 Love Check Form 💖</h2>
+
+<p>1. How much do you love me?</p>
+<textarea></textarea>
+
+<p>2. Do you ever hate me?</p>
+<textarea></textarea>
+
+<p>3. One thing you really want from me?</p>
+<textarea></textarea>
+
+<p>4. Is there any change you expect from me?</p>
+<textarea></textarea>
+
+<p>5. What should I do to make you very happy?</p>
+<textarea></textarea>
+
+<p>6. Do you feel proud of me? Why?</p>
+<textarea></textarea>
+
+<p>7. When did you first feel “She is mine”?</p>
+<textarea></textarea>
+
+<p>8. What is your favorite thing about me?</p>
+<textarea></textarea>
+
+<p>9. If I cry, what will you do?</p>
+<textarea></textarea>
+
+<p>10. If we fight, who should say sorry first?</p>
+<textarea></textarea>
+
+<p>11. One romantic thing you want to do with me?</p>
+<textarea></textarea>
+
+<p>12. Complete this sentence: "You are the ____ part of my life."</p>
+<textarea></textarea>
+
+<button onclick="showResult()">Submit My Love 💙</button>
+
+</div>
+</div>
+
+<!-- RESULT -->
+<div class="section" id="result">
+<div class="card">
+<h2>💙 Forever Us 💙</h2>
+
+<p>
+"Un kaiya pidichu nikkum bodhu,<br>" + "En life full ah secure aagidum nu namburen.<br><br>" + "Nee enaku boyfriend illa…<br>" + "Nee en future husband nu feel panra alavukku<br>" + "En heart un kitta attach aayiduchu.<br><br>" + "Naan perfect illa…<br>" + "Konjam overthink pannuven,<br>" + "Konjam emotional aagiduven,<br>" + "Sila time childish ah irupen…<br><br>" + "Aana oru vishayam mattum unaku promise panren —<br>" + "<b>Unna vida maaten.</b><br><br>" + "Life la kashtam varalam…<br>" + "Financial stress varalam…<br>" + "Family pressure varalam…<br>" + "Fights varalam…<br><br>" + "Aana naan un pakkam dhan nikkuren.<br><br>" + "Un success la naan proud ah siripen.<br>" + "Un failure la naan unna tight ah hug pannuven.<br>" + "Un tears la naan strong aagiduven.<br><br>" + "Niresh…<br>" + "Unaku oru wife venum na,<br>" + "Un dreams support pannura,<br>" + "Un parents ah respect pannura,<br>" + "Un kooda grow aagura ponnu venum na…<br><br>" + "<b>Naan ready. 💍</b><br><br>" + "Daily morning ezhundha udane<br>" + "‘Indha aal en husband aagaporavan’<br>" + "nu nenachu pray panra alavukku<br>" + "Naan unna love panren.<br><br>" + "Ego varalam… kovam varalam…<br>" + "Aana naan choose panradhu always <b>us</b>.<br><br>" + "Un kaiya vidaama<br>" + "Un pakkathula dhan<br>" + "Forever nadakka aasai padra<br>" + "<b>Un future wife. 💙</b>";
+</p>
+
+<img src= photo.png alt="Couple">
+
+</div>
+</div>
+
+<script>
+function startLove(){
+    document.getElementById("intro").classList.remove("active");
+    document.getElementById("questions").classList.add("active");
+
+    // Play music after click (mobile allows only after interaction)
+    var music = document.getElementById("music");
+    music.play();
+}
+
+function showResult(){
+    document.getElementById("questions").classList.remove("active");
+    document.getElementById("result").classList.add("active");
+}
+</script>
+
+</body>
+</html>
